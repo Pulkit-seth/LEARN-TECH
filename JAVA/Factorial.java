@@ -8,7 +8,7 @@ public class Factorial {
         for(int i=1; i<=num; i++){
             factorial *= i;
         }
-        System.out.println("Factorial of " + num + " is: " + factorial);
+        System.out.println("Factorial of given " + num + " is: " + factorial);
         sc.close();
     }
 }
