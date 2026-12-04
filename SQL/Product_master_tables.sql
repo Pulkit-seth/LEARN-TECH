@@ -12,7 +12,7 @@ INSERT INTO product_master VALUES ('P07865', '1.22 floppies', 5, 100, 525, 500);
 
 INSERT INTO product_master VALUES ('P07885', 'CD Drive', 2.5, 10, 5250, 5100); 
 
-INSERT INTO product_master VALUES ('P07965', '540 HDD', 4, 10, 8400, 8000); 
+INSERT INTO product_master VALUES ('P07965', '540 HDD', 4, 10, 8400, 7500); 
 
 INSERT INTO product_master VALUES ('P07975', '1.44 Drive', 5, 10, 1050, 1000); 
 
