@@ -23,7 +23,7 @@ int main(){
     for(int i =0; i<n; i++){
         cin>>arr[i];
     }
-    cout<<"Before swap"<<endl;
+    cout<<"Before swap elements"<<endl;
      for(int i =0; i<n; i++){
         cout<<arr[i]<<" ";
     }
