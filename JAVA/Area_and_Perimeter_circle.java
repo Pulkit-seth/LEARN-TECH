@@ -7,7 +7,7 @@ public class Area_and_Perimeter_circle {
         double area = Math.PI * radius * radius;
         double perimeter = 2 * Math.PI * radius;
 
-        System.out.println("Area of the circle: " + area);
+        System.out.println("Area of the circle is: " + area);
         System.out.println("Perimeter of the circle: " + perimeter);
         sc.close();
 
