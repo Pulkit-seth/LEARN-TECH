@@ -37,7 +37,7 @@ using namespace std;
     }
     
 int main() {
-    vector<int> nums = {5, 7, 7, 8, 8, 10};
+    vector<int> nums = {5, 7, 7, 8, 8, 10, 12};
     int target = 8; 
     vector<int> result = searchRange(nums, target);
     cout << "First and Last Occurrence of " << target << ": [" << result[0] << ", " << result[1] << "]" << endl; // Output: [3, 4]
